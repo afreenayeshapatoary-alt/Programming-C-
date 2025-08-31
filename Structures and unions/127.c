@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+// Define a structure named Student
+struct Student {
+    char name[50];
+    int roll;
+    float marks;
+};
+
+int main() {
+    // Declare a variable of type Student
+    struct Student s;
+
+    printf("Enter name: ");
+    scanf("%s", s.name);
+    printf("Enter roll number: ");
+    scanf("%d", &s.roll);
+    printf("Enter marks: ");
+    scanf("%f", &s.marks);
+
+    printf("\nDisplaying Information\n");
+    printf("Name: %s\n", s.name);
+    printf("Roll number: %d\n", s.roll);
+    printf("Marks: %.2f\n", s.marks);
+
+    return 0;
+}
