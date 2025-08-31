@@ -1,0 +1,7 @@
+#include <stdio.h>
+
+int main() {
+    // Prints "Hello, World!" to the standard output
+    printf("Hello, World!\n");
+    return 0;
+}
